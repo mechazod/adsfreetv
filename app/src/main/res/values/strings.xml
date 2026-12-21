@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AdFree TV</string>
+    <string name="splash_tagline">Keep watching without a break</string>
+    <string name="disclaimer_title">Disclaimer &amp; Terms of Use</string>
+    <string name="disclaimer_message">This app is provided strictly \"AS IS\" without any warranties, express or implied, and is not affiliated with, endorsed by, or sponsored by YouTube or Google.\n\nBy continuing, you acknowledge that you use this app entirely at your own risk. The developer accepts zero liability and will not pay any compensation or damages whatsoever for any failure, service interruption, account restriction, or loss arising from your use of this app.</string>
+    <string name="disclaimer_accept">I Agree &amp; Continue</string>
+    <string name="disclaimer_decline">Exit</string>
+</resources>

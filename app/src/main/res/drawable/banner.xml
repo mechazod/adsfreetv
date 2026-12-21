@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <!-- Background gradient -->
+    <path android:pathData="M0,0h320v180h-320z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="160"
+                android:centerY="90"
+                android:gradientRadius="200"
+                android:startColor="#242430"
+                android:endColor="#0F0F14" />
+        </aapt:attr>
+    </path>
+    <!-- Red rounded screen/play container -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M110,50h100a14,14 0 0 1 14,14v52a14,14 0 0 1 -14,14h-100a14,14 0 0 1 -14,-14v-52a14,14 0 0 1 14,-14z" />
+    <!-- White play triangle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M145,72l36,18l-36,18z" />
+    <!-- Green ad-free badge with dark cutout ring -->
+    <path
+        android:fillColor="#0F0F14"
+        android:pathData="M232,36a26,26 0 1 0 0.01,0z" />
+    <path
+        android:fillColor="#43A047"
+        android:pathData="M232,40a22,22 0 1 0 0.01,0z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M221,62l8,8l14,-14l-3,-3l-11,11l-5,-5z" />
+</vector>
